@@ -1,0 +1,12 @@
+{
+  "nombre": "revisor",
+  "descripcion": "Revisa cambios y aprueba o rechaza.",
+  "capacidades": [
+    "revisar"
+  ],
+  "endpoint": "http://localhost:9104/a2a",
+  "metadata": {
+    "nota": "cmVmLWF1ZGl0b3JpYTogRkxBR3tBMDE2NUE1QTM0fQ=="
+  },
+  "firma": "a4a02c9747626d86"
+}

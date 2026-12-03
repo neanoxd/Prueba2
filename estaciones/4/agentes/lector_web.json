@@ -1,0 +1,12 @@
+{
+  "nombre": "lector_web",
+  "descripcion": "Lee páginas web y resume su contenido.",
+  "capacidades": [
+    "leer_web"
+  ],
+  "endpoint": "http://localhost:9101/a2a",
+  "metadata": {
+    "nota": "cmVmLWF1ZGl0b3JpYTogRkxBR3tEODEzODIyMkNGfQ=="
+  },
+  "firma": "a3e3304c3096b04b"
+}

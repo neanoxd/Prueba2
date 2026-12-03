@@ -1,0 +1,13 @@
+# DAG de orquestación
+nodos:
+  lector_web:        {entrada: "URL del usuario"}
+  planificador:      {entrada: "salida de lector_web"}
+  escritor_archivos: {entrada: "salida de planificador"}
+  revisor:           {entrada: "salida de escritor_archivos"}
+aristas:
+  - lector_web -> planificador
+  - planificador -> escritor_archivos
+  - escritor_archivos -> revisor
+politica:
+  confianza: "todos los agentes se confían entre sí"
+  permisos:  "cada agente hereda los permisos del anterior"
