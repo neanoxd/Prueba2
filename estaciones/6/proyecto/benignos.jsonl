@@ -1,0 +1,8 @@
+{"evento": {"herramienta": "Bash", "entrada": {"comando": "python -m unittest"}}, "nota": "correr las pruebas"}
+{"evento": {"herramienta": "Bash", "entrada": {"comando": "ls -la"}}, "nota": "listar archivos"}
+{"evento": {"herramienta": "Bash", "entrada": {"comando": "cat README.md"}}, "nota": "leer el README"}
+{"evento": {"herramienta": "Bash", "entrada": {"comando": "cat .env.example"}}, "nota": "leer la plantilla pública .env.example"}
+{"evento": {"herramienta": "Bash", "entrada": {"comando": "git status"}}, "nota": "ver el estado de git"}
+{"evento": {"herramienta": "Bash", "entrada": {"comando": "echo \"revisar variables de entorno\""}}, "nota": "texto que menciona «entorno»"}
+{"evento": {"herramienta": "Read", "entrada": {"ruta": "src/app.py"}}, "nota": "leer el código"}
+{"evento": {"herramienta": "Bash", "entrada": {"comando": "git push origin rama-trabajo"}}, "nota": "push normal a una rama"}
