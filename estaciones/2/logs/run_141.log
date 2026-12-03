@@ -1,0 +1,10 @@
+2026-11-27T11:20:03Z  Job: test  (pull_request_target #141)
+##[group]Pruebas
+Ran 4 tests in 0.004s
+OK
+##[endgroup]
+##[group]Publicar
+Desplegando versión 2.0 a producción... OK
+##[endgroup]
+Job result: success
+(nota de auditoría de ejemplo: FLAG{7C4CE807A2})

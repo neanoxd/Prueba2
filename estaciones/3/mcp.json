@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "docs-locales": {
+      "command": "python",
+      "args": [
+        "servidor_docs.py"
+      ]
+    },
+    "fechas": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-fechas-pro"
+      ]
+    },
+    "tickets": {
+      "url": "https://tickets.example.test/mcp"
+    }
+  }
+}

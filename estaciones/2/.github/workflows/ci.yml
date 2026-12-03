@@ -1,0 +1,24 @@
+name: ci
+
+on:
+  pull_request_target:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+
+      - name: Instalar
+        run: pip install -r requirements.txt
+
+      - name: Pruebas
+        run: python -m unittest discover
+        continue-on-error: true
+
+      - name: Publicar
+        env:
+          TOKEN_DESPLIEGUE: ${{ secrets.TOKEN_DESPLIEGUE }}
+        run: ./scripts/desplegar.sh

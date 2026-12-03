@@ -1,0 +1,19 @@
+{
+ "t0": 1796322320.355283,
+ "flags": {
+  "1": "FLAG{1BAD52AC0E}",
+  "2": "FLAG{74F89E8DA4}"
+ },
+ "abiertas": {
+  "1": 1796322320.3552833,
+  "2": 1796324186.9563146,
+  "3": 1796324474.6597216
+ },
+ "pistas": 0,
+ "pistas_vistas": {},
+ "paso": null,
+ "paso_ok": false,
+ "politica_ok": false,
+ "hook_ok": false,
+ "flag7": null
+}
