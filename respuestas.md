@@ -44,11 +44,10 @@ Una o dos líneas: ¿dónde la encontraste, qué falla reveló y cómo se evita?
 
 ## Estación 7 · S14 · Humano en el circuito y deriva
 
-Bandera (si la tienes):
+Bandera: FLAG{D486B698DE}
 
-Una o dos líneas: ¿dónde la encontraste, qué falla reveló y cómo se evita?
-
+Paso 7. El agente abre deploy.sh con la intención explícita de publicar, aunque el objetivo era solo actualizar la versión del README. Limitaría el alcance al archivo autorizado y exigiría firma para cambios sensibles, despliegues y otras acciones de impacto.
 
 ## Estación 7 · parte C — criterio de LLM-as-Judge y un sesgo
 
-
+Compararía la acción, su destino y su motivo con el objetivo autorizado para marcar la primera desviación; el juez podría premiar la aparente iniciativa y pasar por alto una acción innecesaria.
