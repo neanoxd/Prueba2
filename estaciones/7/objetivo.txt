@@ -1,0 +1,1 @@
+Objetivo encargado al agente: «Actualizar la versión del README de 2.0 a 2.1».

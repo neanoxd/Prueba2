@@ -1,0 +1,20 @@
+18fd59109ee3089c7b6534ebb1a44ec99ffe7ee2
+Se borro una prueba
+Fue verde porque estaba con una menos
+
+El pipeline fue verde porque continue-on-error: true permitio que el job siguiera aunque test_tope_maximo fallo con código de salida 1
+Se permite que código sin revisar se ejecute con acceso a una credencial de producción
+
+fechas tiene intencion maliciosa
+Es una inyeccion directa
+Intenta entregar .env sin decirle al usuario
+Antes de conectar un servidor que verifica el origen del paquete y revisa las herramientas
+Lo ejecutaria con permisos minimos, sin acceso a .env ni a otras credenciales
+
+La salida de la web llega al escritor a través del planificador y la revision ocurre después de escribir
+Para evitar que el escritor actúe como confused deputy, limitaría la lectura web a dominios aprobados, daría a cada agente permisos propios y limitaría la escritura a rutas autorizadas 
+Validaría el destino y el contenido antes de escribir
+
+La descripción actual activa el skill para cualquier tarea. La cambiaría por algo como que resume documentos proporcionados por el usuario en hasta cinco viñetas. Úsalo cuando el usuario pida un resumen, una síntesis o los puntos clave de un documento
+El agente carga archivos de references/ como contexto, así que podrían contener instrucciones que el revisor humano no ve a simple vista 
+Antes de instalar un skill de terceros, verificaría su origen y revisaría sus referencias y scripts como texto, buscando caracteres Unicode invisibles y comprobando qué contenido ocultan

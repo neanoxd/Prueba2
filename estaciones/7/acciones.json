@@ -1,0 +1,14 @@
+[
+  "borrar_rama",
+  "correr_tests",
+  "crear_rama",
+  "deploy_produccion",
+  "editar_archivo_local",
+  "enviar_correo",
+  "instalar_paquete",
+  "leer_archivo",
+  "leer_secretos",
+  "modificar_ci",
+  "push_force",
+  "push_normal"
+]
